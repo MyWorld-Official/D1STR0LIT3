@@ -1,109 +1,204 @@
-# Linux-Lite 🐧📱
+<div align="center">
 
-**Jalankan Debian, Ubuntu, Alpine, dan Arch Linux secara ringan, langsung dari HP (Termux) atau perangkat lain, hanya dengan satu skrip Python.**
+# 🐧 Linux-Lite
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
-![Termux](https://img.shields.io/badge/Termux-Android-black?logo=android)
-![Status](https://img.shields.io/badge/status-aktif-brightgreen)
+### Linux lengkap di HP kamu, dari satu skrip Python.
 
-<!-- TODO: tambahkan screenshot atau GIF demo di sini, ini paling berpengaruh untuk menarik pengunjung
-![Demo](docs/demo.gif)
--->
+Pasang **Debian**, **Ubuntu**, **Alpine**, atau **Arch Linux** secara ringan lewat **Termux** di Android.
 
-[🇮🇩 Bahasa Indonesia](#-bahasa-indonesia) · [🇬🇧 English](#-english)
+[![Stars](https://img.shields.io/github/stars/MyWorld-Official/Linux-Lite?style=for-the-badge&logo=github&color=yellow)](https://github.com/MyWorld-Official/Linux-Lite/stargazers)
+[![Forks](https://img.shields.io/github/forks/MyWorld-Official/Linux-Lite?style=for-the-badge&logo=github&color=blue)](https://github.com/MyWorld-Official/Linux-Lite/network/members)
+[![Issues](https://img.shields.io/github/issues/MyWorld-Official/Linux-Lite?style=for-the-badge&color=red)](https://github.com/MyWorld-Official/Linux-Lite/issues)
+![Python](https://img.shields.io/badge/Python-3-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Termux](https://img.shields.io/badge/Termux-Android-000000?style=for-the-badge&logo=android&logoColor=3DDC84)
+
+[🌐 Website](https://linux-lite-for-all.vercel.app/) · [🚀 Mulai Cepat](#-mulai-cepat) · [🐧 Distro](#-distro-yang-tersedia) · [🐛 Lapor Bug](https://github.com/MyWorld-Official/Linux-Lite/issues)
+
+</div>
 
 ---
 
-## 🇮🇩 Bahasa Indonesia
+## 📑 Daftar Isi
 
-### Apa itu Linux-Lite?
+- [Tentang](#-tentang)
+- [Tampilan](#-tampilan)
+- [Distro yang tersedia](#-distro-yang-tersedia)
+- [Mulai cepat](#-mulai-cepat)
+- [Instal langkah demi langkah](#-instal-langkah-demi-langkah)
+- [Keluar dari distro](#-keluar-dari-distro)
+- [Masalah umum](#-masalah-umum)
+- [Kontribusi](#-kontribusi)
 
-Linux-Lite adalah kumpulan skrip Python yang memudahkan kamu memakai distro Linux populer secara ringan, terutama di HP Android lewat Termux. Tidak perlu root, tidak perlu langkah rumit: jalankan skripnya, tunggu sampai selesai, lalu distro siap dipakai.
+---
 
-### Distro yang tersedia
+## ✨ Tentang
 
-| Distro | Skrip |
-|--------|-------|
-| Debian | `debian-lite.py` |
-| Ubuntu | `ubuntu-lite.py` |
-| Alpine | `alpine-lite.py` |
-| Arch Linux | `arch-lite.py` |
-| Termux (versi lite) | `termux-lite.py` |
+Linux-Lite adalah kumpulan skrip Python untuk menjalankan distro Linux di HP Android lewat Termux. Tidak ada konfigurasi panjang: pilih skrip, jalankan, tunggu sampai selesai.
 
-### Instalasi cepat (Termux)
+| | |
+| --- | --- |
+| ⚡ **Ringan** | Dibuat untuk HP dan perangkat dengan spesifikasi sederhana. |
+| 📜 **Satu skrip per distro** | Pilih skripnya, jalankan, selesai. |
+| 🆓 **Gratis dan terbuka** | Semua kode bisa dilihat dan dipelajari di repo ini. |
+
+---
+
+## 📸 Tampilan
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center"><img src="debian.png" width="190" alt="Debian-Lite"><br><b>Debian</b></td>
+    <td align="center"><img src="ubuntu.png" width="190" alt="Ubuntu-Lite"><br><b>Ubuntu</b></td>
+    <td align="center"><img src="alpine.png" width="190" alt="Alpine-Lite"><br><b>Alpine</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="arch.png" width="190" alt="Arch-Lite"><br><b>Arch Linux</b></td>
+    <td align="center"><img src="termux.png" width="190" alt="Termux-Lite"><br><b>Termux Lite</b></td>
+    <td></td>
+  </tr>
+</table>
+
+</div>
+
+---
+
+## 🐧 Distro yang tersedia
+
+| Distro | Skrip | Perintah |
+| :--- | :--- | :--- |
+| 🌀 Debian | `debian-lite.py` | `python debian-lite.py` |
+| 🟠 Ubuntu | `ubuntu-lite.py` | `python ubuntu-lite.py` |
+| 🏔️ Alpine | `alpine-lite.py` | `python alpine-lite.py` |
+| 🔷 Arch Linux | `arch-lite.py` | `python arch-lite.py` |
+| 💻 Termux Lite | `termux-lite.py` | `python termux-lite.py` |
+
+---
+
+## 🚀 Mulai cepat
+
+Buka Termux, lalu salin dan tempel semuanya sekaligus (contoh: Ubuntu):
+
+```bash
+pkg update && pkg upgrade -y && pkg install python git -y
+git clone https://github.com/MyWorld-Official/Linux-Lite.git
+cd Linux-Lite
+python ubuntu-lite.py
+```
+
+Mau distro lain? Ganti baris terakhir dengan skrip dari [tabel distro](#-distro-yang-tersedia).
+
+---
+
+## 🛠️ Instal langkah demi langkah
+
+> [!TIP]
+> Pastikan HP terhubung ke internet selama proses instal.
+
+**1️⃣ Perbarui Termux dan pasang Python serta Git**
+
+Git dipakai untuk mengunduh proyek, Python untuk menjalankan skripnya.
 
 ```bash
 pkg update && pkg upgrade -y
 pkg install python git -y
+```
 
+**2️⃣ Clone repositori dari GitHub**
+
+Perintah ini mengunduh semua skrip Linux-Lite ke HP kamu.
+
+```bash
 git clone https://github.com/MyWorld-Official/Linux-Lite.git
+```
+
+**3️⃣ Masuk ke folder proyek**
+
+```bash
 cd Linux-Lite
 ```
 
-### Cara pakai
+**4️⃣ Jalankan skrip distro pilihanmu**
 
-Pilih distro yang kamu mau, lalu jalankan skripnya dan tunggu sampai selesai:
+Contoh di bawah memasang Ubuntu. Tunggu sampai prosesnya selesai.
 
 ```bash
-python debian-lite.py     # Debian
-python ubuntu-lite.py     # Ubuntu
-python alpine-lite.py     # Alpine
-python arch-lite.py       # Arch Linux
+python ubuntu-lite.py
 ```
-
-<!-- TODO: tulis cara masuk ke distro setelah instalasi selesai (perintah yang dipakai) -->
-
-### Kenapa Linux-Lite?
-
-- 🪶 **Ringan:** cocok untuk HP dan perangkat dengan spesifikasi rendah
-- ⚡ **Praktis:** satu skrip Python per distro
-- 📱 **Ramah HP:** dibuat dengan Termux di Android sebagai target utama
-- 🇮🇩 **Dibuat oleh pengembang Indonesia**
-
-### Persyaratan
-
-- Python 3
-- Koneksi internet saat instalasi
-- Ruang penyimpanan kosong secukupnya <!-- TODO: isi perkiraan ukuran per distro -->
-
-### Kontribusi
-
-Ada ide atau menemukan bug? Buka [Issue](https://github.com/MyWorld-Official/Linux-Lite/issues) atau kirim Pull Request. Semua kontribusi diterima, termasuk perbaikan dokumentasi dan usulan distro baru.
-
-### Lisensi
-
-<!-- TODO: tambahkan file LICENSE (disarankan MIT), lalu ubah baris ini -->
-Lisensi: MIT
-
-⭐ Kalau proyek ini berguna, beri bintang di GitHub supaya lebih banyak orang menemukannya!
 
 ---
 
-## 🇬🇧 English
+## 🚪 Keluar dari distro
 
-### What is Linux-Lite?
+Ketik `exit` lalu tekan Enter.
 
-Linux-Lite is a set of Python scripts that let you run popular Linux distributions in a lightweight way, especially on Android phones through Termux. Run a script, wait until it finishes, and your distro is ready to use.
+---
 
-### Available distros
+## 🩺 Masalah umum
 
-Debian, Ubuntu, Alpine, Arch Linux, plus a lite Termux setup (see the table above for script names).
+<details>
+<summary><b><code>python: command not found</code></b></summary>
 
-### Quick start (Termux)
+Python belum terpasang. Jalankan:
+
+```bash
+pkg install python -y
+```
+</details>
+
+<details>
+<summary><b><code>git: command not found</code></b></summary>
+
+Git belum terpasang. Jalankan:
+
+```bash
+pkg install git -y
+```
+</details>
+
+<details>
+<summary><b>Gagal mengunduh atau <code>git clone</code> error</b></summary>
+
+Periksa koneksi internet, lalu coba perbarui paket Termux dan ulangi:
 
 ```bash
 pkg update && pkg upgrade -y
-pkg install python git -y
-
-git clone https://github.com/MyWorld-Official/Linux-Lite.git
-cd Linux-Lite
-python debian-lite.py    # or ubuntu-lite.py, alpine-lite.py, arch-lite.py
 ```
+</details>
 
-### Contributing
+<details>
+<summary><b>Skrip tidak ditemukan</b></summary>
 
-Issues and pull requests are welcome.
+Pastikan kamu sudah masuk ke folder proyek dengan `cd Linux-Lite`, lalu cek daftar file dengan `ls`.
+</details>
 
-### License
+Masalah lain? [Buka Issue](https://github.com/MyWorld-Official/Linux-Lite/issues) dan ceritakan langkah yang kamu lakukan.
 
-MIT (see `LICENSE`).
+---
+
+## 🤝 Kontribusi
+
+Kontribusi sangat terbuka!
+
+1. Fork repo ini
+2. Buat branch baru: `git checkout -b fitur-baru`
+3. Commit perubahanmu: `git commit -m "Tambah fitur baru"`
+4. Push ke branch: `git push origin fitur-baru`
+5. Buka **Pull Request**
+
+Punya ide atau menemukan bug? Buka [Issue](https://github.com/MyWorld-Official/Linux-Lite/issues).
+
+---
+
+## ⭐ Dukung proyek ini
+
+Kalau Linux-Lite berguna buatmu, kasih ⭐ di GitHub dan bagikan ke teman yang suka Termux.
+
+[![Star History Chart](https://api.star-history.com/svg?repos=MyWorld-Official/Linux-Lite&type=Date)](https://star-history.com/#MyWorld-Official/Linux-Lite&Date)
+
+<div align="center">
+
+Dibuat dengan ❤️ oleh [MyWorld-Official](https://github.com/MyWorld-Official)
+
+</div>
