@@ -1,18 +1,18 @@
 <div align="center">
 
-# 🐧 Linux-Lite
+# 🐧 D1STR0LiT3 / DISTROLITE V1.0
 
 ### Linux lengkap di HP kamu, dari satu skrip Python.
 
 Pasang **Debian**, **Ubuntu**, **Alpine**, atau **Arch Linux** secara ringan lewat **Termux** di Android.
 
-[![Stars](https://img.shields.io/github/stars/MyWorld-Official/Linux-Lite?style=for-the-badge&logo=github&color=yellow)](https://github.com/MyWorld-Official/Linux-Lite/stargazers)
-[![Forks](https://img.shields.io/github/forks/MyWorld-Official/Linux-Lite?style=for-the-badge&logo=github&color=blue)](https://github.com/MyWorld-Official/Linux-Lite/network/members)
-[![Issues](https://img.shields.io/github/issues/MyWorld-Official/Linux-Lite?style=for-the-badge&color=red)](https://github.com/MyWorld-Official/Linux-Lite/issues)
+[![Stars](https://img.shields.io/github/stars/MyWorld-Official/D1str0Lit3?style=for-the-badge&logo=github&color=yellow)](https://github.com/MyWorld-Official/D1str0Lit3/stargazers)
+[![Forks](https://img.shields.io/github/forks/MyWorld-Official/D1str0Lit3?style=for-the-badge&logo=github&color=blue)](https://github.com/MyWorld-Official/D1str0Lit3/network/members)
+[![Issues](https://img.shields.io/github/issues/MyWorld-Official/D1str0Lit3?style=for-the-badge&color=red)](https://github.com/MyWorld-Official/D1str0Lit3/issues)
 ![Python](https://img.shields.io/badge/Python-3-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Termux](https://img.shields.io/badge/Termux-Android-000000?style=for-the-badge&logo=android&logoColor=3DDC84)
 
-[🌐 Website](https://linux-lite-for-all.vercel.app/) · [🚀 Mulai Cepat](#-mulai-cepat) · [🐧 Distro](#-distro-yang-tersedia) · [🐛 Lapor Bug](https://github.com/MyWorld-Official/Linux-Lite/issues)
+[🌐 Website](https://d1str0lit3.vercel.app/) · [🚀 Mulai Cepat](#-mulai-cepat) · [🐧 Distro](#-distro-yang-tersedia) · [🐛 Lapor Bug](https://github.com/MyWorld-Official/D1str0Lit3/issues)
 
 </div>
 
@@ -33,7 +33,7 @@ Pasang **Debian**, **Ubuntu**, **Alpine**, atau **Arch Linux** secara ringan lew
 
 ## ✨ Tentang
 
-Linux-Lite adalah kumpulan skrip Python untuk menjalankan distro Linux di HP Android lewat Termux. Tidak ada konfigurasi panjang: pilih skrip, jalankan, tunggu sampai selesai.
+D1str0Lit3 adalah kumpulan skrip Python untuk menjalankan distro Linux di HP Android lewat Termux. Tidak ada konfigurasi panjang: pilih skrip, jalankan, tunggu sampai selesai.
 
 | | |
 | --- | --- |
@@ -82,8 +82,8 @@ Buka Termux, lalu salin dan tempel semuanya sekaligus (contoh: Ubuntu):
 
 ```bash
 pkg update && pkg upgrade -y && pkg install python git -y
-git clone https://github.com/MyWorld-Official/Linux-Lite.git
-cd Linux-Lite
+git clone https://github.com/MyWorld-Official/D1str0Lit3.git
+cd D1str0Lit3
 python ubuntu-lite.py
 ```
 
@@ -107,16 +107,16 @@ pkg install python git -y
 
 **2️⃣ Clone repositori dari GitHub**
 
-Perintah ini mengunduh semua skrip Linux-Lite ke HP kamu.
+Perintah ini mengunduh semua skrip D1str0Lit3 ke HP kamu.
 
 ```bash
-git clone https://github.com/MyWorld-Official/Linux-Lite.git
+git clone https://github.com/MyWorld-Official/D1str0Lit3.git
 ```
 
 **3️⃣ Masuk ke folder proyek**
 
 ```bash
-cd Linux-Lite
+cd D1str0Lit3
 ```
 
 **4️⃣ Jalankan skrip distro pilihanmu**
@@ -170,10 +170,10 @@ pkg update && pkg upgrade -y
 <details>
 <summary><b>Skrip tidak ditemukan</b></summary>
 
-Pastikan kamu sudah masuk ke folder proyek dengan `cd Linux-Lite`, lalu cek daftar file dengan `ls`.
+Pastikan kamu sudah masuk ke folder proyek dengan `cd D1str0Lit3`, lalu cek daftar file dengan `ls`.
 </details>
 
-Masalah lain? [Buka Issue](https://github.com/MyWorld-Official/Linux-Lite/issues) dan ceritakan langkah yang kamu lakukan.
+Masalah lain? [Buka Issue](https://github.com/MyWorld-Official/D1str0Lit3/issues) dan ceritakan langkah yang kamu lakukan.
 
 ---
 
@@ -187,15 +187,15 @@ Kontribusi sangat terbuka!
 4. Push ke branch: `git push origin fitur-baru`
 5. Buka **Pull Request**
 
-Punya ide atau menemukan bug? Buka [Issue](https://github.com/MyWorld-Official/Linux-Lite/issues).
+Punya ide atau menemukan bug? Buka [Issue](https://github.com/MyWorld-Official/D1str0Lit3/issues).
 
 ---
 
 ## ⭐ Dukung proyek ini
 
-Kalau Linux-Lite berguna buatmu, kasih ⭐ di GitHub dan bagikan ke teman yang suka Termux.
+Kalau D1str0Lit3 berguna buatmu, kasih ⭐ di GitHub dan bagikan ke teman yang suka Termux.
 
-[![Star History Chart](https://api.star-history.com/svg?repos=MyWorld-Official/Linux-Lite&type=Date)](https://star-history.com/#MyWorld-Official/Linux-Lite&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=MyWorld-Official/D1str0Lit3&type=Date)](https://star-history.com/#MyWorld-Official/D1str0Lit3&Date)
 
 <div align="center">
 
